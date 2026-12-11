@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.gguf
+*.onnx
+*.part
+*.log
+.resources-ready.json
+.setup.lock
+runtime/
+work/v19/tools/
+work/v20/tools/
+work/v19/node_modules/
+work/v14/libs/
